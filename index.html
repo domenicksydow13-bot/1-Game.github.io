@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>1-Game</title>
+<style>
+body{
+  margin:0;
+  background:#0b0f14;
+  color:white;
+  font-family:Arial;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:100vh;
+  flex-direction:column;
+}
+button{
+  padding:15px 30px;
+  font-size:20px;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<h1>🎮 1-Game</h1>
+<p>Meine Website ist online 🚀</p>
+
+<button onclick="randomYT()">Zufälliges YouTube</button>
+
+<script>
+function randomYT(){
+  const links=[
+    "https://www.youtube.com",
+    "https://www.youtube.com/shorts",
+    "https://m.youtube.com"
+  ];
+  location.href = links[Math.floor(Math.random()*links.length)];
+}
+</script>
+
+</body>
+</html>
